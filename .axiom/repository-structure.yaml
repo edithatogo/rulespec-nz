@@ -18,6 +18,7 @@ allowed_root_files:
   - .gitignore
   - .pre-commit-config.yaml
   - AGENTS.md
+  - CITATION.cff
   - CLAUDE.md
   - CONTRIBUTING.md
   - GEMINI.md
